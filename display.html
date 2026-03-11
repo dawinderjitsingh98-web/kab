@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kabaddi Scoreboard Display</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="display-page transparent-bg">
+  <div class="scoreboard-container">
+    <div class="room-picker">
+      <label for="roomIdDisplayInput">
+        Room ID <span style="font-size:0.9em;color:#bbb;">
+          (e.g. kabaddi-2026 — Use any text and number, e.g. kabaddi-12345 or room-001)
+        </span>
+      </label>
+      <input id="roomIdDisplayInput" placeholder="Enter Room ID (e.g. kabaddi-2026)" autocomplete="off">
+      <button id="joinRoomBtn">Join</button>
+      <div id="joinedDisplayInfo" style="display:none;margin-top:12px;">
+        <span id="joinedRoomDisplay"></span>
+        <button id="leaveRoomDisplayBtn" type="button">Change Room</button>
+      </div>
+    </div>
+    <div class="scoreboard" style="display:none;">
+      <div class="team-info team-a">
+        <span id="teamAName">Team A</span>
+        <span class="score" id="scoreAValue">0</span>
+      </div>
+      <div class="center-info">
+        <span id="matchTypeLabel">Kabaddi Match</span>
+        <span class="fullscreen-btn" id="fullscreenBtn" title="Fullscreen">⛶</span>
+      </div>
+      <div class="team-info team-b">
+        <span id="teamBName">Team B</span>
+        <span class="score" id="scoreBValue">0</span>
+      </div>
+    </div>
+    <div class="toggle-bg-btn">
+      <button id="toggleBgBtn">Toggle Transparent BG</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

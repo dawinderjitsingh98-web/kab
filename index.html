@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kabaddi Scoreboard Control</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="control-page">
+  <div class="control-container">
+    <header>
+      <h1>🏆 Kabaddi Scoreboard Control</h1>
+      <p class="subtitle">Enter a Room ID below. Use the same Room ID on phone and display for each match. Example: <b>kabaddi-2026</b></p>
+    </header>
+    <div class="inputs">
+      <div>
+        <label for="roomIdInput">
+          Room ID <span style="font-size:0.9em;color:#bbb;">
+            (e.g. kabaddi-2026 — Use any text and number, e.g. kabaddi-12345 or room-001)
+          </span>
+        </label>
+        <input id="roomIdInput" placeholder="Enter Room ID (e.g. kabaddi-2026)" autocomplete="off">
+        <button id="createRoomBtn" type="button">Create/Join</button>
+      </div>
+      <div id="joinedInfo" style="display:none;margin-top:12px;">
+        <span id="joinedRoom"></span> <button id="leaveRoomBtn" type="button">Change Room</button>
+      </div>
+      <div id="controlFields" style="display:none;">
+        <div>
+          <label>Team A</label>
+          <input id="teamAInput" maxlength="20" placeholder="Team A">
+        </div>
+        <div>
+          <label>Team B</label>
+          <input id="teamBInput" maxlength="20" placeholder="Team B">
+        </div>
+        <div>
+          <label>Match Type</label>
+          <input id="matchTypeInput" placeholder="Match type" maxlength="30">
+        </div>
+        <div>
+          <label>
+            <input type="checkbox" id="showBoardToggle" checked>
+            Scoreboard Visible
+          </label>
+        </div>
+      </div>
+    </div>
+    <div class="score-controls" id="scoreControlSection" style="display:none;">
+      <div class="team-control team-a">
+        <div class="team-label">Team A</div>
+        <div class="score" id="scoreA">0</div>
+        <div class="button-row">
+          <button id="decA">−</button>
+          <button id="incA">+</button>
+        </div>
+      </div>
+      <div class="team-control team-b">
+        <div class="team-label">Team B</div>
+        <div class="score" id="scoreB">0</div>
+        <div class="button-row">
+          <button id="decB">−</button>
+          <button id="incB">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="actions" id="actionsSection" style="display:none;">
+      <button id="resetBtn">Reset</button>
+      <button id="openDisplayBtn">Open Scoreboard Display</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

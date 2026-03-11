@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kabaddi Scoreboard Control Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="control-page">
+  <script>
+    // Protect this page: Must be logged in
+    if(localStorage.getItem("kabaddiLoggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+  <!-- ... Your control panel code goes here ... -->
+</body>
+</html>

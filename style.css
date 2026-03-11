@@ -1,0 +1,289 @@
+:root {
+  --yellow: #FFD700;
+  --black: #111;
+  --gray: #333;
+  --border-radius: 18px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', 'Arial', sans-serif;
+  background: var(--gray);
+  color: var(--black);
+  transition: background 0.4s;
+}
+
+.control-container {
+  max-width: 480px;
+  margin: 40px auto;
+  background: var(--black);
+  color: #fff;
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  padding: 36px;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 8px;
+  color: var(--yellow);
+}
+.subtitle {
+  color: #BBB;
+  font-size: 1em;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.inputs input, .room-picker input {
+  border-radius: 8px;
+  border: 2px solid var(--yellow);
+  font-size: 1em;
+  padding: 8px;
+  outline: none;
+  margin-top: 6px;
+  background: #222;
+  color: #fff;
+}
+
+.inputs label, .room-picker label {
+  font-weight: 600;
+}
+
+.inputs button, .room-picker button {
+  background: var(--yellow);
+  color: var(--black);
+  font-weight: bold;
+  border: none;
+  border-radius: 9px;
+  padding: 8px 14px;
+  font-size: 1em;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.inputs button:hover, .room-picker button:hover {
+  background: #c9b701;
+}
+
+.score-controls {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.team-control {
+  background: #222;
+  border-radius: 12px;
+  padding: 18px 12px;
+  flex: 1;
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.team-label {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: var(--yellow);
+  margin-bottom: 8px;
+}
+
+.team-a .score, .team-b .score {
+  font-size: 2.2em;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: var(--yellow);
+  background: #111;
+  padding: 14px 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(255, 215, 0, 0.15);
+  transition: transform 0.15s;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+}
+
+.button-row button {
+  font-size: 1.4em;
+  font-weight: bold;
+  padding: 7px 18px;
+  border-radius: 9px;
+  border: none;
+  color: #222;
+  background: var(--yellow);
+  transition: background 0.2s, color 0.2s, transform 0.25s;
+  cursor: pointer;
+}
+
+.button-row button:active {
+  background: #fff;
+  transform: scale(0.95);
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.actions button {
+  background: var(--yellow);
+  color: #222;
+  font-weight: bold;
+  border: none;
+  border-radius: 9px;
+  padding: 12px 18px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.actions button:hover {
+  background: #c9b701;
+}
+
+/* ----- DISPLAY PAGE ----- */
+.scoreboard-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.room-picker {
+  margin-bottom: 20px;
+  background: #222;
+  color: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+
+.scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--black);
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.28);
+  min-width: 400px;
+  padding: 18px 28px;
+  margin-bottom: 16px;
+  transition: background 0.4s;
+}
+
+.team-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 24px;
+}
+
+.team-a {
+  color: var(--yellow);
+}
+.team-b {
+  color: #fff;
+}
+
+.team-info span.name {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.team-info .score {
+  font-size: 4.8em;
+  font-weight: bold;
+  margin-bottom: 6px;
+  background: #222;
+  color: var(--yellow);
+  padding: 16px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(255, 215, 0, 0.12);
+  transition: transform 0.17s;
+}
+
+.center-info {
+  text-align: center;
+}
+#matchTypeLabel {
+  display: block;
+  font-size: 1.3em;
+  color: var(--yellow);
+  margin-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(255,215,0,0.11);
+}
+
+.fullscreen-btn {
+  background: transparent;
+  color: var(--yellow);
+  border: none;
+  font-size: 1.8em;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.toggle-bg-btn button {
+  font-size: 1em;
+  padding: 6px 18px;
+  border-radius: 9px;
+  border: none;
+  color: #222;
+  background: var(--yellow);
+  margin-top: 14px;
+  cursor: pointer;
+}
+
+.transparent-bg .scoreboard {
+  background: transparent;
+  box-shadow: none;
+}
+.transparent-bg body {
+  background: transparent;
+}
+
+@media (max-width: 830px) {
+  .scoreboard {
+    min-width: 180px;
+    padding: 6px 8px;
+  }
+  .scoreboard-container {
+    padding: 0 6px;
+  }
+  .room-picker {
+    padding: 8px;
+  }
+  .team-info .score {
+    font-size: 2em;
+    padding: 6px 12px;
+  }
+}
+
+.team-info .score {
+  animation: popScore 0.4s ease;
+}
+@keyframes popScore {
+  0% { transform: scale(0.92);}
+  60% { transform: scale(1.04);}
+  100% { transform: scale(1);}
+}
